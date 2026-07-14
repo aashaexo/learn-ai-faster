@@ -1,0 +1,118 @@
+[
+  {
+    "id": "path-first-agent",
+    "name": "Build your first AI agent",
+    "goal": "Go from 'what is an agent?' to shipping a working agent with tools",
+    "audience": "Developers who code but haven't built with LLMs",
+    "items": [
+      "karpathy-intro-llms",
+      "openai-practical-guide-building-agents",
+      "anthropic-building-effective-agents",
+      "openai-structured-outputs-guide",
+      "openai-function-calling-guide",
+      "openai-agents-sdk-docs"
+    ],
+    "capstone": "Build an agent that manages one real workflow in your life (triage a folder, monitor a feed, draft replies) with at least two tools."
+  },
+  {
+    "id": "path-rag-chatbot",
+    "name": "Chat with your docs (RAG)",
+    "goal": "Build a chatbot that answers questions over your own documents",
+    "audience": "Developers, especially those using Next.js/Postgres/Supabase",
+    "items": [
+      "openai-embeddings-guide",
+      "supabase-generate-embeddings",
+      "supabase-semantic-search",
+      "vercel-ai-sdk-nextjs-quickstart",
+      "vercel-ai-sdk-rag-agent",
+      "supabase-rag-with-permissions"
+    ],
+    "capstone": "Ship a RAG chatbot over a real document set you own (team wiki, personal notes, product docs) with per-user permissions."
+  },
+  {
+    "id": "path-ai-coding",
+    "name": "Code 10x faster with AI",
+    "goal": "Master AI-assisted coding with Claude Code and Cursor",
+    "audience": "Working developers who want AI in their daily workflow",
+    "items": [
+      "cursor-learn-context",
+      "cursor-learn-agents",
+      "anthropic-claude-code-101",
+      "simonw-llms-for-code",
+      "cursor-learn-working-with-agents",
+      "anthropic-claude-code-best-practices",
+      "anthropic-claude-code-in-action"
+    ],
+    "capstone": "Take a real backlog item you've been avoiding and ship it end-to-end with an agent, including tests — then write down which prompts worked."
+  },
+  {
+    "id": "path-llm-internals",
+    "name": "Understand LLMs under the hood",
+    "goal": "Genuinely understand how transformers and LLMs work, from intuition to code",
+    "audience": "Curious engineers; the full path requires Python",
+    "items": [
+      "3b1b-neural-networks",
+      "3b1b-transformers",
+      "karpathy-intro-llms",
+      "karpathy-deep-dive-llms",
+      "karpathy-zero-to-hero",
+      "karpathy-nanogpt"
+    ],
+    "capstone": "Train your own small GPT on a dataset you care about (your chat logs, a favorite author) and write up what it learned."
+  },
+  {
+    "id": "path-ship-ai-feature",
+    "name": "Ship an AI feature in your app",
+    "goal": "Add a production-quality AI feature to an existing web app",
+    "audience": "Full-stack developers (Next.js-flavored)",
+    "items": [
+      "dlai-prompt-engineering",
+      "vercel-ai-sdk-nextjs-quickstart",
+      "openai-structured-outputs-guide",
+      "vercel-ai-sdk-multimodal-agent",
+      "vercel-nextjs-ai-chatbot-template"
+    ],
+    "capstone": "Ship one AI feature to real users in an app you already run — streaming, error-handled, with structured outputs."
+  },
+  {
+    "id": "path-mcp-builder",
+    "name": "Build MCP servers",
+    "goal": "Connect AI to your tools and data by building Model Context Protocol servers",
+    "audience": "Developers already comfortable calling LLM APIs",
+    "items": [
+      "anthropic-building-effective-agents",
+      "anthropic-intro-mcp",
+      "anthropic-mcp-advanced",
+      "anthropic-agent-sdk-overview"
+    ],
+    "capstone": "Build and publish an MCP server for a tool you use daily that has an API but no MCP server yet."
+  },
+  {
+    "id": "path-no-code-start",
+    "name": "AI for non-coders",
+    "goal": "Build useful AI automations without writing code",
+    "audience": "Complete beginners — no programming required",
+    "items": [
+      "karpathy-intro-llms",
+      "dlai-prompt-engineering",
+      "notion-custom-agent-guide",
+      "replit-vibe-coding-101",
+      "replit-build-with-agent"
+    ],
+    "capstone": "Build one working automation that saves you 30+ minutes a week — a Notion agent or a small Replit app."
+  },
+  {
+    "id": "path-prompt-mastery",
+    "name": "Prompt engineering mastery",
+    "goal": "Get reliably great outputs from any model",
+    "audience": "Anyone who uses LLMs, from chat users to API builders",
+    "items": [
+      "dlai-prompt-engineering",
+      "anthropic-prompt-eng-interactive-tutorial",
+      "promptingguide-main",
+      "dlai-building-systems",
+      "openai-gpt-5-prompting-guide"
+    ],
+    "capstone": "Take a prompt you use often, build a 10-case eval set, and iterate until it passes 10/10."
+  }
+]

@@ -1,0 +1,21 @@
+name: Validate catalog
+
+on:
+  pull_request:
+    paths: ["catalog/**", "scripts/**"]
+  push:
+    branches: [main]
+    paths: ["catalog/**", "scripts/**"]
+  schedule:
+    - cron: "0 6 * * 1" # weekly link check, Mondays 06:00 UTC
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check-links.mjs

@@ -1,0 +1,822 @@
+[
+  {
+    "id": "anthropic-prompt-eng-interactive-tutorial",
+    "title": "Anthropic's Prompt Engineering Interactive Tutorial",
+    "source": "Anthropic",
+    "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+    "topics": [
+      "prompting",
+      "llm-fundamentals"
+    ],
+    "format": "interactive",
+    "difficulty": "beginner",
+    "est_hours": 6,
+    "prerequisites": [],
+    "why": "Nine chapters of hands-on exercises with an answer key make this the canonical way to actually learn prompting instead of just reading about it."
+  },
+  {
+    "id": "anthropic-claude-code-101",
+    "title": "Claude Code 101",
+    "source": "Anthropic",
+    "url": "https://anthropic.skilljar.com/claude-code-101",
+    "topics": [
+      "claude-code",
+      "ai-coding"
+    ],
+    "format": "course",
+    "difficulty": "beginner",
+    "est_hours": 3,
+    "prerequisites": [],
+    "why": "The official on-ramp to agentic coding, taking you from installation to daily-workflow fluency with quizzes and a certificate."
+  },
+  {
+    "id": "anthropic-building-with-claude-api",
+    "title": "Building with the Claude API",
+    "source": "Anthropic",
+    "url": "https://anthropic.skilljar.com/claude-with-the-anthropic-api",
+    "topics": [
+      "api-basics",
+      "prompting",
+      "rag",
+      "agents"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 12,
+    "prerequisites": [
+      "anthropic-prompt-eng-interactive-tutorial"
+    ],
+    "why": "Anthropic's flagship developer course covers the full arc from first API call to RAG and agent architectures in one structured curriculum."
+  },
+  {
+    "id": "anthropic-claude-code-in-action",
+    "title": "Claude Code in Action",
+    "source": "Anthropic",
+    "url": "https://anthropic.skilljar.com/claude-code-in-action",
+    "topics": [
+      "claude-code",
+      "ai-coding",
+      "mcp"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 4,
+    "prerequisites": [
+      "anthropic-claude-code-101"
+    ],
+    "why": "Goes under the hood of the coding agent itself — tool-use systems, context management, custom commands, hooks, and GitHub integration."
+  },
+  {
+    "id": "anthropic-intro-mcp",
+    "title": "Introduction to Model Context Protocol",
+    "source": "Anthropic",
+    "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+    "topics": [
+      "mcp",
+      "tool-use"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 5,
+    "prerequisites": [],
+    "why": "Build MCP servers and clients from scratch in Python and master all three primitives — tools, resources, and prompts — from the protocol's creators."
+  },
+  {
+    "id": "anthropic-mcp-advanced",
+    "title": "Model Context Protocol: Advanced Topics",
+    "source": "Anthropic",
+    "url": "https://anthropic.skilljar.com/model-context-protocol-advanced-topics",
+    "topics": [
+      "mcp",
+      "deployment",
+      "tool-use"
+    ],
+    "format": "course",
+    "difficulty": "advanced",
+    "est_hours": 5,
+    "prerequisites": [
+      "anthropic-intro-mcp"
+    ],
+    "why": "The only official course on production MCP — sampling, notifications, roots, and STDIO vs StreamableHTTP transports."
+  },
+  {
+    "id": "anthropic-building-effective-agents",
+    "title": "Building Effective AI Agents",
+    "source": "Anthropic",
+    "url": "https://www.anthropic.com/engineering/building-effective-agents",
+    "topics": [
+      "agents",
+      "tool-use",
+      "llm-fundamentals"
+    ],
+    "format": "guide",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "The most-cited essay on agent design, defining the workflow-vs-agent distinction and six composable patterns the whole industry now uses."
+  },
+  {
+    "id": "anthropic-claude-code-best-practices",
+    "title": "Best practices for Claude Code",
+    "source": "Anthropic",
+    "url": "https://code.claude.com/docs/en/best-practices",
+    "topics": [
+      "claude-code",
+      "ai-coding",
+      "agents"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 1.5,
+    "prerequisites": [
+      "anthropic-claude-code-101"
+    ],
+    "why": "Battle-tested patterns from Anthropic's own engineers — context management, verification loops, CLAUDE.md hygiene, and parallel-session scaling."
+  },
+  {
+    "id": "anthropic-agent-sdk-overview",
+    "title": "Agent SDK overview",
+    "source": "Anthropic",
+    "url": "https://code.claude.com/docs/en/agent-sdk/overview",
+    "topics": [
+      "agents",
+      "claude-code",
+      "mcp",
+      "tool-use"
+    ],
+    "format": "docs",
+    "difficulty": "advanced",
+    "est_hours": 2,
+    "prerequisites": [
+      "anthropic-claude-code-101",
+      "anthropic-building-effective-agents"
+    ],
+    "why": "Shows how to embed the entire Claude Code agent loop — tools, hooks, subagents, sessions — into your own Python or TypeScript apps."
+  },
+  {
+    "id": "openai-practical-guide-building-agents",
+    "title": "A Practical Guide to Building Agents",
+    "source": "OpenAI",
+    "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+    "topics": [
+      "agents",
+      "llm-fundamentals",
+      "safety"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 1.5,
+    "prerequisites": [],
+    "why": "OpenAI's plain-language playbook on when to build an agent, how to design tools and guardrails, and how to scale from single- to multi-agent systems."
+  },
+  {
+    "id": "openai-academy-how-to-build-ai-agents",
+    "title": "How to Build AI Agents",
+    "source": "OpenAI",
+    "url": "https://academy.openai.com/public/clubs/india-gkubq/videos/how-to-build-ai-agents-2025-06-04",
+    "topics": [
+      "agents",
+      "api-basics",
+      "tool-use"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "OpenAI Academy session pairing the Responses API and Agents SDK with real production case studies from Hebbia, Coinbase, and Box."
+  },
+  {
+    "id": "openai-embeddings-guide",
+    "title": "Vector embeddings",
+    "source": "OpenAI",
+    "url": "https://developers.openai.com/api/docs/guides/embeddings",
+    "topics": [
+      "embeddings",
+      "rag"
+    ],
+    "format": "docs",
+    "difficulty": "beginner",
+    "est_hours": 2,
+    "prerequisites": [],
+    "why": "The definitive first-party reference on embeddings for search, clustering, and recommendations, with runnable code for every use case."
+  },
+  {
+    "id": "openai-structured-outputs-guide",
+    "title": "Structured model outputs",
+    "source": "OpenAI",
+    "url": "https://developers.openai.com/api/docs/guides/structured-outputs",
+    "topics": [
+      "structured-output",
+      "api-basics"
+    ],
+    "format": "docs",
+    "difficulty": "beginner",
+    "est_hours": 1.5,
+    "prerequisites": [],
+    "why": "Teaches guaranteed schema-conformant JSON with Pydantic/Zod — the single biggest reliability upgrade for anyone shipping LLM features."
+  },
+  {
+    "id": "openai-function-calling-guide",
+    "title": "Function calling",
+    "source": "OpenAI",
+    "url": "https://developers.openai.com/api/docs/guides/function-calling",
+    "topics": [
+      "tool-use",
+      "api-basics",
+      "agents"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 2,
+    "prerequisites": [
+      "openai-structured-outputs-guide"
+    ],
+    "why": "The core skill behind every agent: the full tool-calling loop plus advanced features like strict mode, parallel calls, and custom grammars."
+  },
+  {
+    "id": "openai-agents-sdk-docs",
+    "title": "OpenAI Agents SDK",
+    "source": "OpenAI",
+    "url": "https://openai.github.io/openai-agents-python/",
+    "topics": [
+      "agents",
+      "tool-use",
+      "voice"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 4,
+    "prerequisites": [
+      "openai-function-calling-guide"
+    ],
+    "why": "OpenAI's production agent framework — handoffs, guardrails, memory, and voice agents — documented with a minimal-abstraction philosophy."
+  },
+  {
+    "id": "openai-gpt-5-prompting-guide",
+    "title": "GPT-5 prompting guide",
+    "source": "OpenAI",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide",
+    "topics": [
+      "prompting",
+      "agents",
+      "ai-coding"
+    ],
+    "format": "notebook",
+    "difficulty": "advanced",
+    "est_hours": 1.5,
+    "prerequisites": [
+      "openai-function-calling-guide"
+    ],
+    "why": "Frontier-model prompting straight from the source — agentic eagerness control, tool preambles, reasoning effort, and real tuning lessons from Cursor."
+  },
+  {
+    "id": "cursor-learn-context",
+    "title": "Context",
+    "source": "Cursor",
+    "url": "https://cursor.com/learn/context",
+    "topics": [
+      "ai-coding",
+      "prompting"
+    ],
+    "format": "course",
+    "difficulty": "beginner",
+    "est_hours": 0.5,
+    "prerequisites": [],
+    "why": "Cursor's foundations lesson on context windows and system vs user prompts is the mental model everything else in AI-assisted coding builds on."
+  },
+  {
+    "id": "cursor-learn-agents",
+    "title": "Agents",
+    "source": "Cursor",
+    "url": "https://cursor.com/learn/agents",
+    "topics": [
+      "agents",
+      "ai-coding",
+      "tool-use"
+    ],
+    "format": "course",
+    "difficulty": "beginner",
+    "est_hours": 0.5,
+    "prerequisites": [
+      "cursor-learn-context"
+    ],
+    "why": "Explains agents as 'tools in a loop' with unusual honesty about their limits, turning you from task-doer into task-manager."
+  },
+  {
+    "id": "cursor-learn-working-with-agents",
+    "title": "Working with agents",
+    "source": "Cursor",
+    "url": "https://cursor.com/learn/working-with-agents",
+    "topics": [
+      "agents",
+      "ai-coding",
+      "prompting"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [
+      "cursor-learn-agents"
+    ],
+    "why": "The practical playbook for the agent harness — prompt patterns, context management, and avoiding scope creep — straight from the team that builds the harness."
+  },
+  {
+    "id": "cursor-docs-agent-overview",
+    "title": "Cursor Agent",
+    "source": "Cursor",
+    "url": "https://cursor.com/docs/agent/overview",
+    "topics": [
+      "agents",
+      "ai-coding",
+      "tool-use"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [
+      "cursor-learn-working-with-agents"
+    ],
+    "why": "The canonical reference for Agent's tools, checkpoints, and queued messages — what you consult once you're driving agents daily."
+  },
+  {
+    "id": "vercel-ai-sdk-nextjs-quickstart",
+    "title": "Getting Started: Next.js App Router",
+    "source": "Vercel",
+    "url": "https://ai-sdk.dev/docs/getting-started/nextjs-app-router",
+    "topics": [
+      "nextjs",
+      "streaming",
+      "chatbots",
+      "tool-use"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "The fastest legit path from zero to a streaming AI chatbot with tool calls, using useChat and streamText the way the SDK authors intended."
+  },
+  {
+    "id": "vercel-ai-sdk-multimodal-agent",
+    "title": "Multi-Modal Agent",
+    "source": "Vercel",
+    "url": "https://ai-sdk.dev/cookbook/guides/multi-modal-chatbot",
+    "topics": [
+      "chatbots",
+      "nextjs",
+      "streaming",
+      "tool-use"
+    ],
+    "format": "guide",
+    "difficulty": "intermediate",
+    "est_hours": 2,
+    "prerequisites": [
+      "vercel-ai-sdk-nextjs-quickstart"
+    ],
+    "why": "Teaches image and PDF understanding in a chat app while showing off the SDK's one-line provider swapping across OpenAI, Anthropic, and Google."
+  },
+  {
+    "id": "vercel-ai-sdk-rag-agent",
+    "title": "RAG Agent",
+    "source": "Vercel",
+    "url": "https://ai-sdk.dev/cookbook/guides/rag-chatbot",
+    "topics": [
+      "rag",
+      "embeddings",
+      "nextjs",
+      "vector-db"
+    ],
+    "format": "guide",
+    "difficulty": "advanced",
+    "est_hours": 3,
+    "prerequisites": [
+      "vercel-ai-sdk-nextjs-quickstart"
+    ],
+    "why": "A complete RAG build — embeddings, pgvector, Drizzle, and retrieval-as-a-tool — that ends with an agent that stores and recalls knowledge, not just a demo."
+  },
+  {
+    "id": "vercel-nextjs-ai-chatbot-template",
+    "title": "Next.js AI Chatbot",
+    "source": "Vercel",
+    "url": "https://vercel.com/templates/next.js/nextjs-ai-chatbot",
+    "topics": [
+      "chatbots",
+      "nextjs",
+      "fullstack-ai",
+      "deployment"
+    ],
+    "format": "template",
+    "difficulty": "intermediate",
+    "est_hours": 2,
+    "prerequisites": [
+      "vercel-ai-sdk-nextjs-quickstart"
+    ],
+    "why": "Vercel's hackable production chatbot — auth, chat history, Postgres, AI Gateway — is the best codebase to dissect after the quickstart."
+  },
+  {
+    "id": "supabase-generate-embeddings",
+    "title": "Generate Embeddings",
+    "source": "Supabase",
+    "url": "https://supabase.com/docs/guides/ai/quickstarts/generate-text-embeddings",
+    "topics": [
+      "embeddings",
+      "api-basics"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 0.5,
+    "prerequisites": [],
+    "why": "Generates embeddings inside an Edge Function with built-in inference — no external API key — making it the lowest-friction on-ramp to vectors."
+  },
+  {
+    "id": "supabase-semantic-search",
+    "title": "Semantic search",
+    "source": "Supabase",
+    "url": "https://supabase.com/docs/guides/ai/semantic-search",
+    "topics": [
+      "embeddings",
+      "vector-db",
+      "rag"
+    ],
+    "format": "guide",
+    "difficulty": "intermediate",
+    "est_hours": 1.5,
+    "prerequisites": [
+      "supabase-generate-embeddings"
+    ],
+    "why": "The clearest walkthrough of pgvector distance operators, match functions, and IVFFlat vs HNSW indexing — the retrieval half of every RAG app."
+  },
+  {
+    "id": "supabase-rag-with-permissions",
+    "title": "RAG with Permissions",
+    "source": "Supabase",
+    "url": "https://supabase.com/docs/guides/ai/rag-with-permissions",
+    "topics": [
+      "rag",
+      "vector-db",
+      "fullstack-ai"
+    ],
+    "format": "guide",
+    "difficulty": "advanced",
+    "est_hours": 2,
+    "prerequisites": [
+      "supabase-semantic-search"
+    ],
+    "why": "Solves the problem most RAG tutorials ignore — users seeing documents they shouldn't — with Row Level Security applied directly to vector search."
+  },
+  {
+    "id": "supabase-automatic-embeddings",
+    "title": "Automatic embeddings",
+    "source": "Supabase",
+    "url": "https://supabase.com/docs/guides/ai/automatic-embeddings",
+    "topics": [
+      "embeddings",
+      "vector-db",
+      "deployment"
+    ],
+    "format": "guide",
+    "difficulty": "advanced",
+    "est_hours": 3,
+    "prerequisites": [
+      "supabase-semantic-search"
+    ],
+    "why": "A production-grade pipeline that keeps embeddings in sync via triggers, queues, and cron — the difference between a demo and a real vector store."
+  },
+  {
+    "id": "replit-vibe-coding-101",
+    "title": "Vibe coding 101",
+    "source": "Replit",
+    "url": "https://docs.replit.com/learn/foundations/vibe-coding-101",
+    "topics": [
+      "ai-coding",
+      "prompting"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 0.5,
+    "prerequisites": [],
+    "why": "Replit's five-principle framework for agent-driven building gives non-coders a genuinely workable methodology, not just hype."
+  },
+  {
+    "id": "replit-build-with-agent",
+    "title": "Build with Agent",
+    "source": "Replit",
+    "url": "https://docs.replit.com/learn/build-with-agent",
+    "topics": [
+      "agents",
+      "ai-coding",
+      "fullstack-ai"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [
+      "replit-vibe-coding-101"
+    ],
+    "why": "Turns the vibe-coding mindset into concrete Agent workflow habits — Plan mode, Canvas annotations, checkpoints — you'll use on every build."
+  },
+  {
+    "id": "replit-effective-prompting",
+    "title": "Effective prompting with Replit AI",
+    "source": "Replit",
+    "url": "https://docs.replit.com/learn/effective-prompting",
+    "topics": [
+      "prompting",
+      "agents",
+      "ai-coding"
+    ],
+    "format": "guide",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [
+      "replit-vibe-coding-101"
+    ],
+    "why": "Side-by-side weak vs strong prompts for building and debugging with Agent — the fastest way to stop wasting agent runs on vague asks."
+  },
+  {
+    "id": "replit-agent-overview",
+    "title": "Replit Agent",
+    "source": "Replit",
+    "url": "https://docs.replit.com/features/agent/overview",
+    "topics": [
+      "agents",
+      "fullstack-ai",
+      "deployment"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [
+      "replit-build-with-agent"
+    ],
+    "why": "The authoritative map of Agent's capabilities — modes, skills, task system, connectors — for graduating from guided tutorials to real projects."
+  },
+  {
+    "id": "3b1b-neural-networks",
+    "title": "But what is a Neural Network?",
+    "source": "3Blue1Brown",
+    "url": "https://www.3blue1brown.com/lessons/neural-networks",
+    "topics": [
+      "deep-learning",
+      "llm-fundamentals"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "The single best visual intuition for what a neural network actually is, and the gateway to Grant Sanderson's full deep learning series."
+  },
+  {
+    "id": "3b1b-transformers",
+    "title": "Transformers, the tech behind LLMs | Deep Learning Chapter 5",
+    "source": "3Blue1Brown",
+    "url": "https://www.3blue1brown.com/lessons/gpt",
+    "topics": [
+      "transformers",
+      "llm-fundamentals",
+      "deep-learning"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [
+      "3b1b-neural-networks"
+    ],
+    "why": "The clearest animated explanation of attention and the transformer architecture ever made — makes GPT internals click without any code."
+  },
+  {
+    "id": "karpathy-intro-llms",
+    "title": "[1hr Talk] Intro to Large Language Models",
+    "source": "Andrej Karpathy",
+    "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+    "topics": [
+      "llm-fundamentals"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "The canonical one-hour mental model of what an LLM is, how it's trained, and where it's going — from the person who ran AI at Tesla and OpenAI."
+  },
+  {
+    "id": "karpathy-deep-dive-llms",
+    "title": "Deep Dive into LLMs like ChatGPT",
+    "source": "Andrej Karpathy",
+    "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+    "topics": [
+      "llm-fundamentals",
+      "fine-tuning",
+      "transformers"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 3.5,
+    "prerequisites": [
+      "karpathy-intro-llms"
+    ],
+    "why": "A 3.5-hour general-audience walkthrough of the entire LLM pipeline — pretraining, fine-tuning, RLHF, hallucinations — with zero hand-waving."
+  },
+  {
+    "id": "karpathy-zero-to-hero",
+    "title": "Neural Networks: Zero to Hero",
+    "source": "Andrej Karpathy",
+    "url": "https://karpathy.ai/zero-to-hero.html",
+    "topics": [
+      "deep-learning",
+      "transformers",
+      "llm-fundamentals"
+    ],
+    "format": "course",
+    "difficulty": "advanced",
+    "est_hours": 16,
+    "prerequisites": [
+      "3b1b-neural-networks"
+    ],
+    "why": "Build backprop, GPT, and a tokenizer from scratch in code across eight lectures — widely considered the best free deep learning course on the internet."
+  },
+  {
+    "id": "karpathy-nanogpt",
+    "title": "nanoGPT",
+    "source": "Andrej Karpathy",
+    "url": "https://github.com/karpathy/nanoGPT",
+    "topics": [
+      "transformers",
+      "deep-learning",
+      "fine-tuning"
+    ],
+    "format": "guide",
+    "difficulty": "advanced",
+    "est_hours": 8,
+    "prerequisites": [
+      "karpathy-zero-to-hero"
+    ],
+    "why": "Train and finetune a real GPT-2 in ~600 lines of readable code — the hands-on companion that turns Zero to Hero theory into working models."
+  },
+  {
+    "id": "dlai-prompt-engineering",
+    "title": "ChatGPT Prompt Engineering for Developers",
+    "source": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+    "topics": [
+      "prompting",
+      "llm-fundamentals"
+    ],
+    "format": "course",
+    "difficulty": "beginner",
+    "est_hours": 2,
+    "prerequisites": [],
+    "why": "Andrew Ng and OpenAI's Isa Fulford teach prompting-as-engineering in under two hours — the fastest path from casual ChatGPT user to API builder."
+  },
+  {
+    "id": "dlai-building-systems",
+    "title": "Building Systems with the ChatGPT API",
+    "source": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/",
+    "topics": [
+      "prompting",
+      "chatbots",
+      "evals"
+    ],
+    "format": "course",
+    "difficulty": "beginner",
+    "est_hours": 2,
+    "prerequisites": [
+      "dlai-prompt-engineering"
+    ],
+    "why": "The missing step between single prompts and real products: chaining calls, classifying inputs, moderating outputs, and evaluating results."
+  },
+  {
+    "id": "dlai-agents-langgraph",
+    "title": "AI Agents in LangGraph",
+    "source": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/",
+    "topics": [
+      "agents",
+      "tool-use",
+      "rag"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 2,
+    "prerequisites": [
+      "dlai-building-systems"
+    ],
+    "why": "LangChain founder Harrison Chase personally teaches agentic loops, tool calling, and persistence in the framework he built."
+  },
+  {
+    "id": "hf-llm-course",
+    "title": "Hugging Face LLM Course",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "topics": [
+      "transformers",
+      "fine-tuning",
+      "llm-fundamentals",
+      "embeddings"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 30,
+    "prerequisites": [
+      "karpathy-intro-llms"
+    ],
+    "why": "The definitive free, code-first curriculum for the Transformers ecosystem — from pipelines to fine-tuning your own models, with runnable notebooks throughout."
+  },
+  {
+    "id": "hf-agents-course",
+    "title": "AI Agents Course",
+    "source": "Hugging Face",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "topics": [
+      "agents",
+      "tool-use",
+      "evals"
+    ],
+    "format": "course",
+    "difficulty": "intermediate",
+    "est_hours": 20,
+    "prerequisites": [
+      "hf-llm-course"
+    ],
+    "why": "A free certificate course that builds real agents in smolagents, LlamaIndex, and LangGraph — framework-agnostic breadth no other agents course offers."
+  },
+  {
+    "id": "promptingguide-main",
+    "title": "Prompt Engineering Guide",
+    "source": "Prompting Guide",
+    "url": "https://www.promptingguide.ai/",
+    "topics": [
+      "prompting",
+      "rag",
+      "agents"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 6,
+    "prerequisites": [],
+    "why": "The most-cited open reference on prompting techniques — every method from zero-shot to chain-of-thought, backed by the actual research papers."
+  },
+  {
+    "id": "simonw-llms-for-code",
+    "title": "Here's how I use LLMs to help me write code",
+    "source": "Simon Willison",
+    "url": "https://simonwillison.net/2025/Mar/11/using-llms-for-code/",
+    "topics": [
+      "ai-coding",
+      "prompting",
+      "tool-use"
+    ],
+    "format": "guide",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "Hard-won, hype-free tactics for AI-assisted coding from one of the highest-signal builders writing about LLMs, complete with a real 17-minute case study."
+  },
+  {
+    "id": "langchain-python-docs",
+    "title": "LangChain Python Documentation — Overview & Quickstart",
+    "source": "LangChain",
+    "url": "https://docs.langchain.com/oss/python/langchain/overview",
+    "topics": [
+      "agents",
+      "tool-use",
+      "rag"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 3,
+    "prerequisites": [
+      "dlai-prompt-engineering"
+    ],
+    "why": "The official entry point to create_agent and the modern LangChain stack — the fastest sanctioned route from prompt to production agent."
+  },
+  {
+    "id": "notion-api-overview",
+    "title": "Notion API — Connections Overview",
+    "source": "Notion",
+    "url": "https://developers.notion.com/docs/getting-started",
+    "topics": [
+      "automation",
+      "tool-use"
+    ],
+    "format": "docs",
+    "difficulty": "intermediate",
+    "est_hours": 2,
+    "prerequisites": [],
+    "why": "The official starting point for programmatic Notion access — the foundation for wiring LLMs and agents into the workspace where your knowledge already lives."
+  },
+  {
+    "id": "notion-custom-agent-guide",
+    "title": "Build your first Custom Agent",
+    "source": "Notion",
+    "url": "https://www.notion.com/help/guides/build-your-first-custom-agent",
+    "topics": [
+      "agents",
+      "automation"
+    ],
+    "format": "guide",
+    "difficulty": "beginner",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "Ship a working AI agent with triggers, tools, and permissions in an afternoon — no code, and a gentle on-ramp to agentic thinking inside Notion."
+  }
+]
