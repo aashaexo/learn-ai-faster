@@ -64,7 +64,7 @@
     "prerequisites": [
       "anthropic-claude-code-101"
     ],
-    "why": "Goes under the hood of the coding agent itself — tool-use systems, context management, custom commands, hooks, and GitHub integration."
+    "why": "Goes under the hood of the coding agent itself: tool-use systems, context management, custom commands, hooks, and GitHub integration."
   },
   {
     "id": "anthropic-intro-mcp",
@@ -79,7 +79,7 @@
     "difficulty": "intermediate",
     "est_hours": 5,
     "prerequisites": [],
-    "why": "Build MCP servers and clients from scratch in Python and master all three primitives — tools, resources, and prompts — from the protocol's creators."
+    "why": "Build MCP servers and clients from scratch in Python, covering all three primitives (tools, resources, prompts), from the protocol's creators."
   },
   {
     "id": "anthropic-mcp-advanced",
@@ -97,7 +97,7 @@
     "prerequisites": [
       "anthropic-intro-mcp"
     ],
-    "why": "The only official course on production MCP — sampling, notifications, roots, and STDIO vs StreamableHTTP transports."
+    "why": "The only official course on production MCP: sampling, notifications, roots, and STDIO vs StreamableHTTP transports."
   },
   {
     "id": "anthropic-building-effective-agents",
@@ -131,7 +131,7 @@
     "prerequisites": [
       "anthropic-claude-code-101"
     ],
-    "why": "Battle-tested patterns from Anthropic's own engineers — context management, verification loops, CLAUDE.md hygiene, and parallel-session scaling."
+    "why": "Battle-tested patterns from Anthropic's own engineers: context management, verification loops, CLAUDE.md hygiene, parallel-session scaling."
   },
   {
     "id": "anthropic-agent-sdk-overview",
@@ -151,7 +151,7 @@
       "anthropic-claude-code-101",
       "anthropic-building-effective-agents"
     ],
-    "why": "Shows how to embed the entire Claude Code agent loop — tools, hooks, subagents, sessions — into your own Python or TypeScript apps."
+    "why": "How to embed the Claude Code agent loop (tools, hooks, subagents, sessions) into your own Python or TypeScript apps."
   },
   {
     "id": "openai-practical-guide-building-agents",
@@ -249,7 +249,7 @@
     "prerequisites": [
       "openai-function-calling-guide"
     ],
-    "why": "OpenAI's production agent framework — handoffs, guardrails, memory, and voice agents — documented with a minimal-abstraction philosophy."
+    "why": "OpenAI's production agent framework: handoffs, guardrails, memory, and voice agents, documented with a minimal-abstraction philosophy."
   },
   {
     "id": "openai-gpt-5-prompting-guide",
@@ -267,7 +267,7 @@
     "prerequisites": [
       "openai-function-calling-guide"
     ],
-    "why": "Frontier-model prompting straight from the source — agentic eagerness control, tool preambles, reasoning effort, and real tuning lessons from Cursor."
+    "why": "Frontier-model prompting straight from the source: agentic eagerness control, tool preambles, reasoning effort, and tuning lessons from Cursor."
   },
   {
     "id": "cursor-learn-context",
@@ -318,7 +318,7 @@
     "prerequisites": [
       "cursor-learn-agents"
     ],
-    "why": "The practical playbook for the agent harness — prompt patterns, context management, and avoiding scope creep — straight from the team that builds the harness."
+    "why": "The practical playbook for the agent harness (prompt patterns, context management, avoiding scope creep) from the team that builds it."
   },
   {
     "id": "cursor-docs-agent-overview",
@@ -336,7 +336,7 @@
     "prerequisites": [
       "cursor-learn-working-with-agents"
     ],
-    "why": "The canonical reference for Agent's tools, checkpoints, and queued messages — what you consult once you're driving agents daily."
+    "why": "The reference for Agent's tools, checkpoints, and queued messages. What you consult once you're driving agents daily."
   },
   {
     "id": "vercel-ai-sdk-nextjs-quickstart",
@@ -410,7 +410,7 @@
     "prerequisites": [
       "vercel-ai-sdk-nextjs-quickstart"
     ],
-    "why": "Vercel's hackable production chatbot — auth, chat history, Postgres, AI Gateway — is the best codebase to dissect after the quickstart."
+    "why": "Vercel's hackable production chatbot with auth, chat history, Postgres, and AI Gateway. The best codebase to dissect after the quickstart."
   },
   {
     "id": "supabase-generate-embeddings",
@@ -479,7 +479,7 @@
     "prerequisites": [
       "supabase-semantic-search"
     ],
-    "why": "A production-grade pipeline that keeps embeddings in sync via triggers, queues, and cron — the difference between a demo and a real vector store."
+    "why": "A production-grade pipeline that keeps embeddings in sync via triggers, queues, and cron. The difference between a demo and a real vector store."
   },
   {
     "id": "replit-vibe-coding-101",
@@ -512,7 +512,7 @@
     "prerequisites": [
       "replit-vibe-coding-101"
     ],
-    "why": "Turns the vibe-coding mindset into concrete Agent workflow habits — Plan mode, Canvas annotations, checkpoints — you'll use on every build."
+    "why": "Turns the vibe-coding mindset into concrete Agent workflow habits you'll use on every build: Plan mode, Canvas annotations, checkpoints."
   },
   {
     "id": "replit-effective-prompting",
@@ -530,7 +530,7 @@
     "prerequisites": [
       "replit-vibe-coding-101"
     ],
-    "why": "Side-by-side weak vs strong prompts for building and debugging with Agent — the fastest way to stop wasting agent runs on vague asks."
+    "why": "Side-by-side weak vs strong prompts for building and debugging with Agent. The fastest way to stop wasting agent runs on vague asks."
   },
   {
     "id": "replit-agent-overview",
@@ -548,7 +548,7 @@
     "prerequisites": [
       "replit-build-with-agent"
     ],
-    "why": "The authoritative map of Agent's capabilities — modes, skills, task system, connectors — for graduating from guided tutorials to real projects."
+    "why": "A map of Agent's capabilities (modes, skills, task system, connectors) for graduating from guided tutorials to real projects."
   },
   {
     "id": "3b1b-neural-networks",
@@ -631,7 +631,7 @@
     "prerequisites": [
       "3b1b-neural-networks"
     ],
-    "why": "Build backprop, GPT, and a tokenizer from scratch in code across eight lectures — widely considered the best free deep learning course on the internet."
+    "why": "Build backprop, GPT, and a tokenizer from scratch in code across eight lectures. Widely considered the best free deep learning course on the internet."
   },
   {
     "id": "karpathy-nanogpt",
@@ -649,7 +649,7 @@
     "prerequisites": [
       "karpathy-zero-to-hero"
     ],
-    "why": "Train and finetune a real GPT-2 in ~600 lines of readable code — the hands-on companion that turns Zero to Hero theory into working models."
+    "why": "Train and finetune a real GPT-2 in ~600 lines of readable code. The hands-on companion that turns Zero to Hero theory into working models."
   },
   {
     "id": "dlai-prompt-engineering",
@@ -737,7 +737,7 @@
     "prerequisites": [
       "hf-llm-course"
     ],
-    "why": "A free certificate course that builds real agents in smolagents, LlamaIndex, and LangGraph — framework-agnostic breadth no other agents course offers."
+    "why": "A free certificate course that builds real agents in smolagents, LlamaIndex, and LangGraph. No other agents course covers this many frameworks."
   },
   {
     "id": "promptingguide-main",
@@ -773,7 +773,7 @@
   },
   {
     "id": "langchain-python-docs",
-    "title": "LangChain Python Documentation — Overview & Quickstart",
+    "title": "LangChain Python Documentation: Overview & Quickstart",
     "source": "LangChain",
     "url": "https://docs.langchain.com/oss/python/langchain/overview",
     "topics": [
@@ -787,11 +787,11 @@
     "prerequisites": [
       "dlai-prompt-engineering"
     ],
-    "why": "The official entry point to create_agent and the modern LangChain stack — the fastest sanctioned route from prompt to production agent."
+    "why": "The official entry point to create_agent and the modern LangChain stack. The fastest sanctioned route from prompt to production agent."
   },
   {
     "id": "notion-api-overview",
-    "title": "Notion API — Connections Overview",
+    "title": "Notion API: Connections Overview",
     "source": "Notion",
     "url": "https://developers.notion.com/docs/getting-started",
     "topics": [
@@ -802,7 +802,7 @@
     "difficulty": "intermediate",
     "est_hours": 2,
     "prerequisites": [],
-    "why": "The official starting point for programmatic Notion access — the foundation for wiring LLMs and agents into the workspace where your knowledge already lives."
+    "why": "The official starting point for programmatic Notion access, and the foundation for wiring agents into the workspace where your knowledge lives."
   },
   {
     "id": "notion-custom-agent-guide",
@@ -817,6 +817,6 @@
     "difficulty": "beginner",
     "est_hours": 1,
     "prerequisites": [],
-    "why": "Ship a working AI agent with triggers, tools, and permissions in an afternoon — no code, and a gentle on-ramp to agentic thinking inside Notion."
+    "why": "Ship a working AI agent with triggers, tools, and permissions in an afternoon. No code, and a gentle on-ramp to agentic thinking inside Notion."
   }
 ]

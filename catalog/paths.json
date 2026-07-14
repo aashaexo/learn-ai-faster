@@ -43,7 +43,7 @@
       "anthropic-claude-code-best-practices",
       "anthropic-claude-code-in-action"
     ],
-    "capstone": "Take a real backlog item you've been avoiding and ship it end-to-end with an agent, including tests — then write down which prompts worked."
+    "capstone": "Take a real backlog item you have been avoiding and ship it end-to-end with an agent, including tests. Then write down which prompts worked."
   },
   {
     "id": "path-llm-internals",
@@ -72,7 +72,7 @@
       "vercel-ai-sdk-multimodal-agent",
       "vercel-nextjs-ai-chatbot-template"
     ],
-    "capstone": "Ship one AI feature to real users in an app you already run — streaming, error-handled, with structured outputs."
+    "capstone": "Ship one AI feature to real users in an app you already run: streaming, error-handled, with structured outputs."
   },
   {
     "id": "path-mcp-builder",
@@ -91,7 +91,7 @@
     "id": "path-no-code-start",
     "name": "AI for non-coders",
     "goal": "Build useful AI automations without writing code",
-    "audience": "Complete beginners — no programming required",
+    "audience": "Complete beginners; no programming required",
     "items": [
       "karpathy-intro-llms",
       "dlai-prompt-engineering",
@@ -99,7 +99,7 @@
       "replit-vibe-coding-101",
       "replit-build-with-agent"
     ],
-    "capstone": "Build one working automation that saves you 30+ minutes a week — a Notion agent or a small Replit app."
+    "capstone": "Build one working automation that saves you 30+ minutes a week: a Notion agent or a small Replit app."
   },
   {
     "id": "path-prompt-mastery",

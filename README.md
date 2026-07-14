@@ -25,18 +25,31 @@ The catalog is fetched from this repo at runtime, so new tutorials reach install
 
 ## What's in the catalog
 
-| Source | Entries |
-|---|---|
-| Anthropic | prompt engineering interactive tutorial, Claude Code 101, Building with the Claude API, both MCP courses, Building Effective Agents, Agent SDK |
-| OpenAI | practical guide to building agents, function calling, structured outputs, embeddings, Agents SDK, GPT-5 prompting guide |
-| Cursor | the Learn series (context, agents, working with agents), Agent docs |
-| Vercel | AI SDK quickstart, multi-modal and RAG cookbook guides, the Next.js AI chatbot template |
-| Supabase | embeddings, semantic search with pgvector, RAG with row-level security, automatic embedding pipelines |
-| Replit | vibe coding 101, building and prompting with Agent |
-| Karpathy | intro to LLMs, the 3.5h deep dive, Zero to Hero, nanoGPT |
-| others | 3Blue1Brown's neural net series, Hugging Face LLM + agents courses, three DeepLearning.AI short courses, Notion custom agents, Simon Willison on coding with LLMs, promptingguide.ai, LangChain docs |
+**Anthropic (9):** [Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial), [Claude Code 101](https://anthropic.skilljar.com/claude-code-101), [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api), [Claude Code in Action](https://anthropic.skilljar.com/claude-code-in-action), [Introduction to MCP](https://anthropic.skilljar.com/introduction-to-model-context-protocol), [MCP: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics), [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents), [Claude Code Best Practices](https://code.claude.com/docs/en/best-practices), [Agent SDK](https://code.claude.com/docs/en/agent-sdk/overview)
 
-There are also eight pre-built paths in [catalog/paths.json](catalog/paths.json) (first agent, RAG over your docs, AI-assisted coding, LLM internals, MCP servers, and so on) that the skill adapts rather than building from scratch.
+**OpenAI (7):** [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf), [How to Build AI Agents](https://academy.openai.com/public/clubs/india-gkubq/videos/how-to-build-ai-agents-2025-06-04), [Function Calling](https://developers.openai.com/api/docs/guides/function-calling), [Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs), [Vector Embeddings](https://developers.openai.com/api/docs/guides/embeddings), [Agents SDK](https://openai.github.io/openai-agents-python/), [GPT-5 Prompting Guide](https://developers.openai.com/cookbook/examples/gpt-5/gpt-5_prompting_guide)
+
+**Cursor (4):** [Context](https://cursor.com/learn/context), [Agents](https://cursor.com/learn/agents), [Working with Agents](https://cursor.com/learn/working-with-agents), [Agent docs](https://cursor.com/docs/agent/overview)
+
+**Vercel (4):** [AI SDK Next.js Quickstart](https://ai-sdk.dev/docs/getting-started/nextjs-app-router), [Multi-Modal Agent](https://ai-sdk.dev/cookbook/guides/multi-modal-chatbot), [RAG Agent](https://ai-sdk.dev/cookbook/guides/rag-chatbot), [Next.js AI Chatbot template](https://vercel.com/templates/next.js/nextjs-ai-chatbot)
+
+**Supabase (4):** [Generate Embeddings](https://supabase.com/docs/guides/ai/quickstarts/generate-text-embeddings), [Semantic Search](https://supabase.com/docs/guides/ai/semantic-search), [RAG with Permissions](https://supabase.com/docs/guides/ai/rag-with-permissions), [Automatic Embeddings](https://supabase.com/docs/guides/ai/automatic-embeddings)
+
+**Replit (4):** [Vibe Coding 101](https://docs.replit.com/learn/foundations/vibe-coding-101), [Build with Agent](https://docs.replit.com/learn/build-with-agent), [Effective Prompting](https://docs.replit.com/learn/effective-prompting), [Agent docs](https://docs.replit.com/features/agent/overview)
+
+**Andrej Karpathy (4):** [Intro to Large Language Models](https://www.youtube.com/watch?v=zjkBMFhNj_g), [Deep Dive into LLMs](https://www.youtube.com/watch?v=7xTGNNLPyMI), [Neural Networks: Zero to Hero](https://karpathy.ai/zero-to-hero.html), [nanoGPT](https://github.com/karpathy/nanoGPT)
+
+**DeepLearning.AI (3):** [Prompt Engineering for Developers](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/), [Building Systems with the ChatGPT API](https://www.deeplearning.ai/short-courses/building-systems-with-chatgpt/), [AI Agents in LangGraph](https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/)
+
+**3Blue1Brown (2):** [But what is a Neural Network?](https://www.3blue1brown.com/lessons/neural-networks), [Transformers](https://www.3blue1brown.com/lessons/gpt)
+
+**Hugging Face (2):** [LLM Course](https://huggingface.co/learn/llm-course/chapter1/1), [AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction)
+
+**Notion (2):** [Build your first Custom Agent](https://www.notion.com/help/guides/build-your-first-custom-agent), [Notion API](https://developers.notion.com/docs/getting-started)
+
+**Others (3):** [Simon Willison on coding with LLMs](https://simonwillison.net/2025/Mar/11/using-llms-for-code/), [Prompt Engineering Guide](https://www.promptingguide.ai/), [LangChain docs](https://docs.langchain.com/oss/python/langchain/overview)
+
+The full data, with difficulty, time estimates, and prerequisites, is in [catalog/tutorials.json](catalog/tutorials.json). There are also eight pre-built paths in [catalog/paths.json](catalog/paths.json) (first agent, RAG over your docs, AI-assisted coding, LLM internals, MCP servers, and so on) that the skill adapts rather than building from scratch.
 
 ## Contributing
 

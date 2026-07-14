@@ -11,8 +11,8 @@
 
 - Topological order by prerequisites, then easiest-first within a tier.
 - Group into weekly milestones sized to `hours_per_week × 0.8` (the 20% slack is deliberate).
-- Every milestone gets an **outcome sentence**: "By the end of this week you'll have ___" — a build or a capability, never "you'll have watched X".
-- The final milestone is always a capstone: they build the thing from their goal, unaided, using what they learned. The capstone is not a catalog item — it's their project.
+- Every milestone gets an **outcome sentence**: "By the end of this week you'll have ___" - a build or a capability, never "you'll have watched X".
+- The final milestone is always a capstone: they build the thing from their goal, unaided, using what they learned. The capstone is not a catalog item - it's their project.
 
 ## Presentation format
 
@@ -21,15 +21,15 @@
 
 [N] tutorials, about [total] hours. [K] weeks at ~[H] hrs/week.
 
-## Week 1 — [theme]
+## Week 1: [theme]
 
 Goal: [outcome sentence].
 
-1. [Title](url) — [Source], [est_hours]h, [difficulty].
+1. [Title](url) ([Source], [est_hours]h, [difficulty])
    [why line from catalog]
 2. ...
 
-## Week 2 — [theme]
+## Week 2: [theme]
 ...
 
 ## Capstone
@@ -37,7 +37,7 @@ Goal: [outcome sentence].
 [What they'll build, 2-3 sentences, scoped small.]
 ```
 
-Write like a person: no emoji, no bold-label bullets, no hype adjectives. Plain sentences, concrete outcomes.
+Write like a person: no emoji, no em dashes, no bold-label bullets, no hype adjectives. Plain sentences, concrete outcomes. Always render titles as markdown links so the learner can click straight into each tutorial.
 
 After the path, one short paragraph: why this sequence (one sentence), and the offer to save + check in weekly.
 
