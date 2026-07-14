@@ -12,7 +12,7 @@
     "difficulty": "beginner",
     "est_hours": 6,
     "prerequisites": [],
-    "why": "Nine chapters of hands-on exercises with an answer key make this the canonical way to actually learn prompting instead of just reading about it."
+    "why": "Nine chapters of hands-on exercises with an answer key. You learn prompting by doing it, not reading about it."
   },
   {
     "id": "anthropic-claude-code-101",
@@ -113,7 +113,7 @@
     "difficulty": "intermediate",
     "est_hours": 1,
     "prerequisites": [],
-    "why": "The most-cited essay on agent design, defining the workflow-vs-agent distinction and six composable patterns the whole industry now uses."
+    "why": "The essay that defined the workflow-vs-agent distinction and the six composable patterns most agent builders now use."
   },
   {
     "id": "anthropic-claude-code-best-practices",
@@ -198,7 +198,7 @@
     "difficulty": "beginner",
     "est_hours": 2,
     "prerequisites": [],
-    "why": "The definitive first-party reference on embeddings for search, clustering, and recommendations, with runnable code for every use case."
+    "why": "First-party reference on embeddings for search and clustering, with runnable code for each use case."
   },
   {
     "id": "openai-structured-outputs-guide",
@@ -213,7 +213,7 @@
     "difficulty": "beginner",
     "est_hours": 1.5,
     "prerequisites": [],
-    "why": "Teaches guaranteed schema-conformant JSON with Pydantic/Zod — the single biggest reliability upgrade for anyone shipping LLM features."
+    "why": "Schema-conformant JSON with Pydantic or Zod. The single biggest reliability upgrade for anyone shipping LLM features."
   },
   {
     "id": "openai-function-calling-guide",
@@ -300,7 +300,7 @@
     "prerequisites": [
       "cursor-learn-context"
     ],
-    "why": "Explains agents as 'tools in a loop' with unusual honesty about their limits, turning you from task-doer into task-manager."
+    "why": "Explains agents as tools in a loop, with unusual honesty about their limits."
   },
   {
     "id": "cursor-learn-working-with-agents",
@@ -353,7 +353,7 @@
     "difficulty": "beginner",
     "est_hours": 1,
     "prerequisites": [],
-    "why": "The fastest legit path from zero to a streaming AI chatbot with tool calls, using useChat and streamText the way the SDK authors intended."
+    "why": "Zero to a streaming chatbot with tool calls, using useChat and streamText the way the SDK authors intended."
   },
   {
     "id": "vercel-ai-sdk-multimodal-agent",
@@ -391,7 +391,7 @@
     "prerequisites": [
       "vercel-ai-sdk-nextjs-quickstart"
     ],
-    "why": "A complete RAG build — embeddings, pgvector, Drizzle, and retrieval-as-a-tool — that ends with an agent that stores and recalls knowledge, not just a demo."
+    "why": "A complete RAG build: embeddings, pgvector, Drizzle, retrieval-as-a-tool. Ends with an agent that stores and recalls knowledge, not a demo."
   },
   {
     "id": "vercel-nextjs-ai-chatbot-template",
@@ -425,7 +425,7 @@
     "difficulty": "beginner",
     "est_hours": 0.5,
     "prerequisites": [],
-    "why": "Generates embeddings inside an Edge Function with built-in inference — no external API key — making it the lowest-friction on-ramp to vectors."
+    "why": "Embeddings inside an Edge Function with built-in inference, no external API key. The lowest-friction start with vectors."
   },
   {
     "id": "supabase-semantic-search",
@@ -443,7 +443,7 @@
     "prerequisites": [
       "supabase-generate-embeddings"
     ],
-    "why": "The clearest walkthrough of pgvector distance operators, match functions, and IVFFlat vs HNSW indexing — the retrieval half of every RAG app."
+    "why": "pgvector distance operators, match functions, IVFFlat vs HNSW indexing. The retrieval half of every RAG app."
   },
   {
     "id": "supabase-rag-with-permissions",
@@ -461,7 +461,7 @@
     "prerequisites": [
       "supabase-semantic-search"
     ],
-    "why": "Solves the problem most RAG tutorials ignore — users seeing documents they shouldn't — with Row Level Security applied directly to vector search."
+    "why": "Row Level Security applied directly to vector search. Most RAG tutorials skip the users-seeing-docs-they-should-not problem; this one solves it."
   },
   {
     "id": "supabase-automatic-embeddings",
@@ -581,7 +581,7 @@
     "prerequisites": [
       "3b1b-neural-networks"
     ],
-    "why": "The clearest animated explanation of attention and the transformer architecture ever made — makes GPT internals click without any code."
+    "why": "Animated walkthrough of attention and the transformer architecture. Makes GPT internals click without writing any code."
   },
   {
     "id": "karpathy-intro-llms",
@@ -595,7 +595,7 @@
     "difficulty": "beginner",
     "est_hours": 1,
     "prerequisites": [],
-    "why": "The canonical one-hour mental model of what an LLM is, how it's trained, and where it's going — from the person who ran AI at Tesla and OpenAI."
+    "why": "One hour that leaves you with a working mental model of what an LLM is and how it gets trained, from the person who ran AI at Tesla and OpenAI."
   },
   {
     "id": "karpathy-deep-dive-llms",
@@ -613,7 +613,7 @@
     "prerequisites": [
       "karpathy-intro-llms"
     ],
-    "why": "A 3.5-hour general-audience walkthrough of the entire LLM pipeline — pretraining, fine-tuning, RLHF, hallucinations — with zero hand-waving."
+    "why": "A 3.5-hour general-audience walkthrough of the whole LLM pipeline: pretraining, fine-tuning, RLHF, hallucinations. No hand-waving."
   },
   {
     "id": "karpathy-zero-to-hero",
@@ -664,7 +664,7 @@
     "difficulty": "beginner",
     "est_hours": 2,
     "prerequisites": [],
-    "why": "Andrew Ng and OpenAI's Isa Fulford teach prompting-as-engineering in under two hours — the fastest path from casual ChatGPT user to API builder."
+    "why": "Andrew Ng and OpenAI's Isa Fulford teach prompting as engineering, in under two hours, with runnable notebooks."
   },
   {
     "id": "dlai-building-systems",
@@ -719,7 +719,7 @@
     "prerequisites": [
       "karpathy-intro-llms"
     ],
-    "why": "The definitive free, code-first curriculum for the Transformers ecosystem — from pipelines to fine-tuning your own models, with runnable notebooks throughout."
+    "why": "Free, code-first curriculum for the Transformers ecosystem, from pipelines to fine-tuning your own models, with runnable notebooks throughout."
   },
   {
     "id": "hf-agents-course",
@@ -753,7 +753,7 @@
     "difficulty": "beginner",
     "est_hours": 6,
     "prerequisites": [],
-    "why": "The most-cited open reference on prompting techniques — every method from zero-shot to chain-of-thought, backed by the actual research papers."
+    "why": "Open reference covering prompting techniques from zero-shot to chain-of-thought, each linked to the underlying research."
   },
   {
     "id": "simonw-llms-for-code",

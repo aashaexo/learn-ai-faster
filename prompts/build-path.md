@@ -17,23 +17,27 @@
 ## Presentation format
 
 ```markdown
-# Your path: [goal restated as a build]
+# Path: [goal restated as a build]
 
-**[N] tutorials · ~[total] hours · [K] weeks at [H] hrs/week**
+[N] tutorials, about [total] hours. [K] weeks at ~[H] hrs/week.
 
 ## Week 1 — [theme]
-> 🎯 By Friday: [outcome sentence]
 
-1. **[Title](url)** — [Source] · [est_hours]h · [difficulty]
-   *[why line from catalog]*
+Goal: [outcome sentence].
+
+1. [Title](url) — [Source], [est_hours]h, [difficulty].
+   [why line from catalog]
 2. ...
 
 ## Week 2 — [theme]
 ...
 
-## Capstone — [their build]
-> 🎯 [description of what they'll build, 2-3 sentences, scoped small]
+## Capstone
+
+[What they'll build, 2-3 sentences, scoped small.]
 ```
+
+Write like a person: no emoji, no bold-label bullets, no hype adjectives. Plain sentences, concrete outcomes.
 
 After the path, one short paragraph: why this sequence (one sentence), and the offer to save + check in weekly.
 
