@@ -75,7 +75,17 @@ Write the path to `~/.learn-ai-faster/progress.json` (create the directory if ne
 
 Item `status` is `pending` | `in_progress` | `done` | `skipped`.
 
-### 5. Offer follow-through
+### 5. Fresh video supplements (optional, capability-dependent)
+
+The catalog is curated and stable; YouTube moves faster. If the learner prefers video, or asks for "more videos" on a topic, check what the environment offers:
+
+- **Agent-Reach installed** (`agent-reach doctor` succeeds, or `yt-dlp` is on PATH): search YouTube for a recent video on the milestone's topic, pull its transcript with yt-dlp, and confirm it actually covers the milestone's outcome before recommending. A transcript also lets you point into long videos ("for your goal, minutes 40-90 of this 3-hour lecture").
+- **Web search available**: search for the topic plus "YouTube", published within the last year, from channels with real builder credibility (official company channels, freeCodeCamp, conference talks). Open the result to confirm the video exists and matches its title.
+- **Neither**: skip this entirely. The catalog stands on its own.
+
+Rules for supplements: mark them clearly as "fresh find, not in the curated catalog", never let them displace a catalog item that teaches the same thing, and never recommend a video you could not verify exists. At most 1-2 supplements per milestone.
+
+### 6. Offer follow-through
 
 After presenting the path, offer (don't push) two extras:
 - **Check-ins**: a recurring reminder ("want me to check in weekly and adjust the plan?") - if the environment supports scheduled tasks, set one up on request.

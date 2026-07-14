@@ -818,5 +818,218 @@
     "est_hours": 1,
     "prerequisites": [],
     "why": "Ship a working AI agent with triggers, tools, and permissions in an afternoon. No code, and a gentle on-ramp to agentic thinking inside Notion."
+  },
+  {
+    "id": "anthropic-yt-tips-for-building-ai-agents",
+    "title": "Tips for building AI agents",
+    "source": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=LP5OCa20Zpg",
+    "topics": [
+      "agents",
+      "prompting",
+      "tool-use"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 0.3,
+    "prerequisites": [],
+    "why": "Anthropic's own agent researchers spend 18 minutes on when agents are worth building and the pitfalls they see teams hit, straight from the people behind the Building Effective Agents essay."
+  },
+  {
+    "id": "anthropic-yt-prompt-engineering-deep-dive",
+    "title": "AI prompt engineering: A deep dive",
+    "source": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=T9aRN5JkmL8",
+    "topics": [
+      "prompting",
+      "evals",
+      "llm-fundamentals"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 1.3,
+    "prerequisites": [],
+    "why": "A roundtable with Amanda Askell, Zack Witten, David Hershey, and Alex Albert on how Anthropic staff actually write and debug prompts, with more depth than typical prompt-tips content."
+  },
+  {
+    "id": "anthropic-yt-mastering-claude-code",
+    "title": "Mastering Claude Code in 30 minutes",
+    "source": "Anthropic",
+    "url": "https://www.youtube.com/watch?v=6eBSHbLKuN0",
+    "topics": [
+      "claude-code",
+      "ai-coding",
+      "agents"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 0.5,
+    "prerequisites": [],
+    "why": "Boris Cherny, who created Claude Code, walks through the workflows his team uses daily, so you learn the tool from its author rather than from secondhand tip videos."
+  },
+  {
+    "id": "aie-mcp-full-workshop-mahesh-murag",
+    "title": "Building Agents with Model Context Protocol - Full Workshop with Mahesh Murag of Anthropic",
+    "source": "AI Engineer",
+    "url": "https://www.youtube.com/watch?v=kQmXtrmQ5Zg",
+    "topics": [
+      "mcp",
+      "agents",
+      "tool-use"
+    ],
+    "format": "video",
+    "difficulty": "advanced",
+    "est_hours": 1.75,
+    "prerequisites": [],
+    "why": "A full workshop from the Anthropic engineer who works on MCP, covering the protocol's design and building working servers and agents rather than just explaining the idea."
+  },
+  {
+    "id": "aie-how-we-build-effective-agents",
+    "title": "How We Build Effective Agents: Barry Zhang, Anthropic",
+    "source": "AI Engineer",
+    "url": "https://www.youtube.com/watch?v=D7_ipDqhtwk",
+    "topics": [
+      "agents",
+      "prompting",
+      "tool-use"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 0.25,
+    "prerequisites": [],
+    "why": "Fifteen minutes that distill Anthropic's Building Effective Agents essay into three design principles, useful as a checklist before you architect your first agent."
+  },
+  {
+    "id": "aie-vercel-ai-sdk-masterclass",
+    "title": "Vercel AI SDK Masterclass: From Fundamentals to Deep Research",
+    "source": "AI Engineer",
+    "url": "https://www.youtube.com/watch?v=kDlqpN1JyIw",
+    "topics": [
+      "fullstack-ai",
+      "agents",
+      "structured-output",
+      "tool-use"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 1,
+    "prerequisites": [],
+    "why": "Nico Albanese from Vercel live-codes from first API call to a working deep research agent in TypeScript, covering streaming, structured output, and tool calls along the way."
+  },
+  {
+    "id": "openai-yt-maximizing-llm-performance",
+    "title": "A Survey of Techniques for Maximizing LLM Performance",
+    "source": "OpenAI",
+    "url": "https://www.youtube.com/watch?v=ahnGLM-RC1Y",
+    "topics": [
+      "prompting",
+      "rag",
+      "fine-tuning",
+      "evals"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 0.75,
+    "prerequisites": [],
+    "why": "The DevDay talk that gave many teams their mental model for choosing between prompting, RAG, and fine-tuning, including when each one fails."
+  },
+  {
+    "id": "jhoward-hackers-guide-to-language-models",
+    "title": "A Hackers' Guide to Language Models",
+    "source": "Jeremy Howard",
+    "url": "https://www.youtube.com/watch?v=jkrNMKz9pWU",
+    "topics": [
+      "llm-fundamentals",
+      "fine-tuning",
+      "api-basics"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 1.5,
+    "prerequisites": [],
+    "why": "The fast.ai co-founder covers the whole practical stack in one sitting, from calling the OpenAI API to running local models and fine-tuning Llama 2 for text-to-SQL."
+  },
+  {
+    "id": "fcc-learn-rag-from-scratch",
+    "title": "Learn RAG From Scratch - Python AI Tutorial from a LangChain Engineer",
+    "source": "freeCodeCamp",
+    "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8",
+    "topics": [
+      "rag",
+      "embeddings",
+      "vector-db"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 2.5,
+    "prerequisites": [],
+    "why": "Lance Martin of LangChain builds RAG piece by piece in Python and goes past the basics into query rewriting, RAG fusion, and HyDE, techniques most intro tutorials skip."
+  },
+  {
+    "id": "fcc-development-with-llms",
+    "title": "Development with Large Language Models Tutorial - OpenAI, Langchain, Agents, Chroma",
+    "source": "freeCodeCamp",
+    "url": "https://www.youtube.com/watch?v=xZDB1naRUlk",
+    "topics": [
+      "api-basics",
+      "agents",
+      "chatbots",
+      "vector-db"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 2,
+    "prerequisites": [],
+    "why": "A project-based first course in LLM app development that has you shipping a ChatGPT clone, document Q&A, and a browsing agent instead of watching slides."
+  },
+  {
+    "id": "fcc-vercel-ai-sdk-support-agent",
+    "title": "Build a Support Agent with Vercel AI SDK - Full Tutorial",
+    "source": "freeCodeCamp",
+    "url": "https://www.youtube.com/watch?v=WKIjkxxNH0c",
+    "topics": [
+      "agents",
+      "fullstack-ai",
+      "tool-use",
+      "rag"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 2,
+    "prerequisites": [],
+    "why": "A start-to-finish build of a customer support agent, which is the app most companies actually ask for, using the Vercel AI SDK with tools and retrieval wired in."
+  },
+  {
+    "id": "rhs-clippygpt-supabase-doc-search",
+    "title": "ClippyGPT - How I Built Supabase's OpenAI Doc Search (Embeddings)",
+    "source": "Rabbit Hole Syndrome",
+    "url": "https://www.youtube.com/watch?v=Yhtjd7yGGGA",
+    "topics": [
+      "embeddings",
+      "vector-db",
+      "rag",
+      "fullstack-ai"
+    ],
+    "format": "video",
+    "difficulty": "intermediate",
+    "est_hours": 0.7,
+    "prerequisites": [],
+    "why": "Greg Richardson, Supabase's AI lead, rebuilds the company's production doc search on camera with pgvector and embeddings, a real shipped system rather than a toy demo."
+  },
+  {
+    "id": "yc-karpathy-software-is-changing-again",
+    "title": "Andrej Karpathy: Software Is Changing (Again)",
+    "source": "Y Combinator",
+    "url": "https://www.youtube.com/watch?v=LCEmiRjPEtQ",
+    "topics": [
+      "llm-fundamentals",
+      "ai-coding",
+      "agents"
+    ],
+    "format": "video",
+    "difficulty": "beginner",
+    "est_hours": 0.7,
+    "prerequisites": [],
+    "why": "Karpathy's Software 3.0 talk at AI Startup School frames LLMs as a new computing platform and gives builders a vocabulary for partial autonomy that the hands-on courses here assume."
   }
 ]
